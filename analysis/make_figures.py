@@ -43,12 +43,13 @@ def fig2(out):
 
 def fig4(wb, out):
     d = pd.read_excel(wb, sheet_name="Val_LagSweep_ByFold")
+    d["Sharpe"] = np.sqrt(252) * d.Mean / d.Std      # zero risk-free rate, as in the paper (the stored column subtracts 0.0003/day)
     lags = sorted(d.N_LAGS.unique()); sel = {}
     for m in ORDER:
         sel[m] = d[d.Model == m].groupby("N_LAGS").CombinedPickAcc.mean().idxmax()      # selection rule: highest mean validation pick accuracy
     plt.rcParams["font.family"] = "serif"
     fig, axs = plt.subplots(1, 2, figsize=(13, 3.3))
-    for ax, (col, title, fmt, vmin, vmax) in zip(axs, [("CombinedPickAcc", "Combined pick accuracy (chance = 0.50)", "{:.3f}", 0.50, 0.57), ("Sharpe", "Sharpe ratio (before cost)", "{:.2f}", 0.5, 3.8)]):
+    for ax, (col, title, fmt, vmin, vmax) in zip(axs, [("CombinedPickAcc", "Combined pick accuracy (chance = 0.50)", "{:.3f}", 0.50, 0.57), ("Sharpe", "Sharpe ratio (before cost)", "{:.2f}", 0.9, 4.2)]):
         M = np.array([[d[(d.Model == m) & (d.N_LAGS == l)][col].mean() for l in lags] for m in ORDER])
         S = np.array([[d[(d.Model == m) & (d.N_LAGS == l)][col].std(ddof=1) for l in lags] for m in ORDER])
         ax.imshow(M, cmap="YlGnBu", vmin=vmin, vmax=vmax, aspect="auto")

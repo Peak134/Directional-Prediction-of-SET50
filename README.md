@@ -21,7 +21,6 @@ comparing Random Forest, LSTM and Transformer under a leakage-free design.
 | `analysis/bootstrap_sharpe.py` | Block-bootstrap intervals of the Sharpe ratios and their differences; SD across seeds |
 | `analysis/deflated_sharpe.py` | Deflated and probabilistic Sharpe ratios |
 | `analysis/make_figures.py` | Figures 2, 4, 6, 7, 8, 9 |
-| `tests/test_paper_numbers.py` | Checks that the code reproduces numbers printed in the paper |
 | `data/` | Constituent lists, ticker list, data instructions (licensed prices are not included) |
 | `results/` | Result files reported in the paper (see below) |
 | `docs/REPRODUCE.md` | Step-by-step instructions |

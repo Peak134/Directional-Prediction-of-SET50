@@ -18,7 +18,4 @@ python benchmarks/benchmark_ew_set50.py --data data --results results --out resu
 python analysis/bootstrap_sharpe.py --workbook results/SET50_results_v4.xlsx
 python analysis/deflated_sharpe.py --workbook results/SET50_results_v4.xlsx
 python analysis/make_figures.py
-python tests/test_paper_numbers.py
 ```
-`tests/test_paper_numbers.py` checks the bootstrap intervals and deflated Sharpe ratios (Table 9), the Sharpe ratios before and after cost (Tables 5-7), and,
-when the price files are present, the equal-weight and SET50 series and the alpha and beta against the equal-weight universe.

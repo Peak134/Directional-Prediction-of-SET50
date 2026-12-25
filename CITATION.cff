@@ -4,6 +4,6 @@ title: "Directional Prediction of SET50 Index Stock Prices Using Random Forest, 
 authors:
   - family-names: Kasemchainun
     given-names: Chotivit
-repository-code: "https://github.com/Peak134/SET50-Directional-Prediction"
+repository-code: "https://github.com/Peak134/Directional-Prediction-of-SET50"
 license: MIT
 # doi: add Zenodo DOI after the first release

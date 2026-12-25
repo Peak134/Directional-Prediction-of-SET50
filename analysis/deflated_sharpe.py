@@ -43,7 +43,8 @@ def prob_sharpe(r, sr0_ann=0.0):
 
 def run(workbook, cost_after=0.0020, k_small=21, k_large=111):
     val = pd.read_excel(workbook, sheet_name="Val_LagSweep_ByFold")
-    cfg_sharpe = val.groupby(["Model", "N_LAGS"]).Sharpe.mean()          # 21 configurations
+    val["Sharpe0"] = np.sqrt(TD) * val.Mean / val.Std                    # zero risk-free rate, as in the paper (the sheet's Sharpe column subtracts 0.0003/day)
+    cfg_sharpe = val.groupby(["Model", "N_LAGS"]).Sharpe0.mean()         # 21 configurations
     assert len(cfg_sharpe) == k_small, f"expected {k_small} validation configurations, found {len(cfg_sharpe)}"
     sd = cfg_sharpe.std(ddof=1)
     sr0 = {k: expected_max_sharpe(sd, k) for k in (k_small, k_large)}

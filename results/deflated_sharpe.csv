@@ -1,4 +1,4 @@
 Model,"DSR before cost, K=21","DSR before cost, K=111","PSR vs 0, after 0.20%/day","DSR after 0.20%/day, K=21"
-RF,0.9119,0.6338,0.0304,0.0
-LSTM,0.9157,0.659,0.0663,0.0
-Transformer,0.9998,0.9947,0.7853,0.0217
+RF,0.9192,0.6573,0.0304,0.0
+LSTM,0.9225,0.6808,0.0663,0.0
+Transformer,0.9998,0.9956,0.7853,0.0242
