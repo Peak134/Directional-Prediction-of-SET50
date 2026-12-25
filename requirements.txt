@@ -4,8 +4,4 @@ numpy==2.4.6
 pandas==2.2.3
 scikit-learn==1.6.1
 tensorflow==2.22.0
-# Not recorded in environment.json - add the versions printed in your Colab session:
-optuna
-scipy
-openpyxl
-matplotlib
+
