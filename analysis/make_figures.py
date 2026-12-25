@@ -37,7 +37,7 @@ def fig2(out):
     for s in ("top", "right", "left"): ax.spines[s].set_visible(False)
     ax.tick_params(axis="y", length=0)
     ax.legend(handles=[Patch(color=c["train"], label="Train (4 years)"), Patch(color=c["val"], label="Validation year (select $N_{lag}$ & Optuna)"),
-                       Patch(color=c["test"], label="Test year (untouched)")], loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=3, frameon=False, fontsize=10)
+                       Patch(color=c["test"], label="Test year")], loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=3, frameon=False, fontsize=10)
     fig.tight_layout(); fig.savefig(out + "/figure2_folds_timeline.png", dpi=400); plt.close(fig)
 
 

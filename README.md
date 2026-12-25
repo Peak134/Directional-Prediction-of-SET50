@@ -9,7 +9,7 @@ comparing Random Forest, LSTM and Transformer under a leakage-free design.
 - Label: 1 if the stock's intraday return on day t exceeds the median of that day's 50-stock cross-section of the fold (ties -> 0)
 - Rolling 4-year training window, annual retraining; N_lag and the hyperparameters (Optuna, 30 trials per model) are chosen on the
   validation years 2016-2018 only
-- Test: 2019-2025, used once, three seeds (9, 42, 123); transaction costs 0.20% and 0.80% per day
+- Test: 2019-2025, used only for evaluation, three seeds (9, 42, 123); transaction costs 0.20% and 0.80% per day
 - Reference series (as in Ghosh et al., 2022): zero return, equal-weight universe (open to close, long-only), SET50 price index;
   beta and alpha against the equal-weight universe
 
