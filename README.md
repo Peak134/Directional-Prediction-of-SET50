@@ -56,7 +56,7 @@ Google Colab, NVIDIA L4 GPU, Python 3.13.18, TensorFlow 2.22.0, scikit-learn 1.6
 `requirements.txt`). The analysis scripts need only numpy, pandas, scipy, matplotlib and openpyxl.
 
 ## Citation
-See `CITATION.cff`. DOI: to be added (Zenodo).
+See `CITATION.cff`.
 
 ## License
 MIT for the code. The price data remain subject to the terms of their provider.
