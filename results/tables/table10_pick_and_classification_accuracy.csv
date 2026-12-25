@@ -1,0 +1,4 @@
+Model,Accuracy,LongAcc,ShortAcc,CombinedPickAcc
+LSTM,0.5373,0.487,0.5758,0.5314
+RF,0.5382,0.4955,0.5781,0.5368
+Transformer,0.5377,0.4979,0.5882,0.5431

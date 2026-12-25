@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Directional Prediction of SET50 Index Stock Prices Using Random Forest, LSTM and Transformer"
+authors:
+  - family-names: Kasemchainun
+    given-names: Chotivit
+repository-code: "https://github.com/Peak134/SET50-Directional-Prediction"
+license: MIT
+# doi: add Zenodo DOI after the first release
